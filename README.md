@@ -40,14 +40,11 @@ The Appointment Tables was Merged with the Doctors Table and Treatment Table Usi
 
 ![image](TABLE MERGING.jpg)
 
+![image](TABLE MERGING 2.jpg)
 
+>>>>Data Modelling
 
-
-
-
-
-
-
+I Created a relationship between the Appointment Table 
 
 
 **A Breakdown of Patient Record in Well-Life Hospital .**
