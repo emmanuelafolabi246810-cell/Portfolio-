@@ -44,8 +44,9 @@ The Appointment Tables was Merged with the Doctors Table and Treatment Table Usi
 
 >>>>Data Modelling
 
-I Created a relationship between the Appointment Table 
+I Created a relationship between the Appointment table, Patient table and Billing table
 
+![image]()
 
 **A Breakdown of Patient Record in Well-Life Hospital .**
 
