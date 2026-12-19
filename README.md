@@ -8,9 +8,9 @@ Hello! I'm Afolabi Temitope 🤓, a data analyst, educator, and Electrical Engin
 <!--Mention your top/relevant skills here - core and soft skills-->
 ## WHAT I DO
 
-*As a Junior Data Analyst, I provide analytical services for businesses and also tutor beginners in the field.*
+*As a Data Analyst, I provide analytical services for businesses and also tutor beginners in the field.*
 
-**- ✅ Data Analytics Consulting.**
+**- ✅ Data Analytics Skill.**
 I provide in-depth analysis and tailored solutions to help you make data-driven decisions, optimize processes, and drive business growth. 
 
 **- ✅ Beginners Training & Development.**
@@ -19,6 +19,8 @@ I offer beginners training programs in data analysis, visualization, and data-dr
 
 <!--Section 2: List 3-4 key projects-->
 ## MY PORTFOLIO 
+
+## SALES AND REVENUE ANALYSIS
 
 *A glimpse of some of the projects I've been working on.*
 
