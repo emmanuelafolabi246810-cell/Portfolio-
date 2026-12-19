@@ -60,7 +60,7 @@ This personal project has improve my skill in the aspect of Data Cleaning, Data 
 
 You can Download the Document of the Analysis with the Dataset to explore what I have done 👇
 
-[Download BI Document](https://drive.google.com/file/d/19ZMPNt0u7cY3lKivmoPZoS7vG6ChZQ1k/view?usp=drive_link)
+[Download Datasets and BI Document](https://drive.google.com/file/d/19ZMPNt0u7cY3lKivmoPZoS7vG6ChZQ1k/view?usp=drive_link)
 
 ## SALES AND REVENUE ANALYSIS
 
