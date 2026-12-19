@@ -58,35 +58,17 @@ This personal project has improve my skill in the aspect of Data Cleaning, Data 
 
 ![image](Well life Dashboard.jpg)
 
-You can Download the Document of the Analysis with the Dataset to explore what I have done 👇
+>You can Download the Document of the Analysis with the Dataset to explore what I have done 👇
 
 [Download Datasets and BI Document](https://drive.google.com/file/d/19ZMPNt0u7cY3lKivmoPZoS7vG6ChZQ1k/view?usp=drive_link)
 
 ## SALES AND REVENUE ANALYSIS
 
-## Appointment Attendance Analysis of Tender Hospital.
+## Revenue Analysis of Tender Hospital.
 
-**This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards using only Power BI.** 
+Apart from the Appointment Attendance Analysis, Revenue Analysis was also done with Tender Hospital Datasets since the Billing Table was related to the Appointment table in the Data Modelling stage
 
->The Datasets I used for this Personal Project 👇
-
-[Download Dataset](https://drive.google.com/drive/folders/1sLAyBh03vFTMKleGYgK-M6NKPtEo9it_?usp=drive_link)
-
->Merging of Tables
-
-The Hospital Appointment Table was Merged with the Doctors Table and Treatment Table Using a Common ID
-
-![image](TABLE MERGING.jpg)
-
-![image](TABLE MERGING 2.jpg)
-
->Data Modelling
-
-I Created a relationship between the Appointment table, Patient table and Billing table
-
-![image](Screenshot 2026-12-19 231641.jpg)
-
->Revenue Dashboard
+**Revenue Dashboard**
 
 ![image](revenue Analysis of Tender Hostital.jpg)
 
