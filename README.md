@@ -72,7 +72,7 @@ Apart from the Appointment Attendance Analysis, Revenue Analysis was also done w
 
 ![image](revenue Analysis of Tender Hostital.jpg)
 
-**KML Sales Analysis between year 2015 to 2018.**
+## KML Sales Analysis between year 2015 to 2018.
 
 **This project is my final Capstone project using MS- Excel with SkillAhead Academy. I started my skill is Data analytics with this Project.**
 
