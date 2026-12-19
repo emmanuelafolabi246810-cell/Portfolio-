@@ -51,6 +51,7 @@ I Created a relationship between the Appointment table, Patient table and Billin
 >Dashboard
 
 ![image]()
+)
 
 
 
