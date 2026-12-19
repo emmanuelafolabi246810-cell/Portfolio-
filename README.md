@@ -24,17 +24,17 @@ I offer beginners training programs in data analysis, visualization, and data-dr
 
 *The following are glimpse of some of the projects I've been working on.*
 
-## ATTENDANCE AND APPOINTMENT ANALYSIS
+## APPOINTMENT ANALYSIS AND PATIENT RECORD ANALYSIS
 
 ## Appointment Attendance Analysis of Tender Hospital.
 
-**This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards using only Power BI.** 
+This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards using only Power BI.
 
->The Datasets I used for this Personal Project 👇
+**The Datasets I used for this Personal Project 👇**
 
 [Download Dataset](https://drive.google.com/drive/folders/1sLAyBh03vFTMKleGYgK-M6NKPtEo9it_?usp=drive_link)
 
->Merging of Tables
+**Merging of Tables**
 
 The Hospital Appointment Table was Merged with the Doctors Table and Treatment Table Using a Common ID
 
@@ -42,21 +42,25 @@ The Hospital Appointment Table was Merged with the Doctors Table and Treatment T
 
 ![image](TABLE MERGING 2.jpg)
 
->Data Modelling
+**Data Modelling**
 
 I Created a relationship between the Appointment table, Patient table and Billing table
 
 ![image](Screenshot 2026-12-19 231641.jpg)
 
->Dashboard
+**Dashboard**
 
 ![image](Tender Dashboard 1.jpg)
 
-**A Breakdown of Patient Record in Well-Life Hospital .**
+**Patient Record Analysis in Well-Life Hospital .**
+
+This personal project has improve my skill in the aspect of Data Cleaning, Data Modelling, Simple DAX and Building of Dashboards using Power BI.
 
 ![image](WELL LIFE.png)
 
-My final Capstone using Power BI with SkillAhead Academy
+You can Download the Document of the Analysis 👇
+
+[Download BI Document](
 
 ## SALES AND REVENUE ANALYSIS
 
