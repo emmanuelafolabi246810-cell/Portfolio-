@@ -28,7 +28,7 @@ I offer beginners training programs in data analysis, visualization, and data-dr
 
 **Appointment Attendance Analysis of Tender Hospital.**
 
-This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards
+This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards using only Power BI. 
 
 >The Datasets I used for this Personal Project 👇
 
@@ -50,12 +50,7 @@ I Created a relationship between the Appointment table, Patient table and Billin
 
 >Dashboard
 
-![image]()
-)
-
-
-
-
+![image](Tender Dashboard 1.jpg)
 
 **A Breakdown of Patient Record in Well-Life Hospital .**
 
