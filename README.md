@@ -1,5 +1,6 @@
 # Portfolio-
 <!--Section 1: Introduce your self-->
+
 ## ABOUT ME
 
 Hello! I'm Afolabi Temitope 🤓, a data analyst, educator, and Electrical Engineer with a zeal for turning data into insights. I help businesses solve problems and improve growth.
@@ -18,26 +19,49 @@ I offer beginners training programs in data analysis, visualization, and data-dr
 
 
 <!--Section 2: List 3-4 key projects-->
+
 ## MY PORTFOLIO 
 
-## SALES AND REVENUE ANALYSIS
+*The following are glimpse of some of the projects I've been working on.*
 
-*A glimpse of some of the projects I've been working on.*
+## ATTENDANCE AND APPOINTMENT ANALYSIS
 
-**KML Sales Analysis between year 2015 to 2018.**
+**Appointment Attendance Analysis of Tender Hospital.**
+
+This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards
+
+>>>>The Datasets I used for this Personal Project 👇
+
+[Download Dataset](https://drive.google.com/drive/folders/1sLAyBh03vFTMKleGYgK-M6NKPtEo9it_?usp=drive_link)
+
+>>>>Merging of Tables
+
+Three tables was Merged using a common ID
 
 
-![image](Screenshot 2026-10-17 194146.png)
 
-My final Capstone using MS- Excel with SkillAhead Academy
 
-[Read More](https://lnkd.in/p/etg9RFah)
+
+
+
+
 
 **A Breakdown of Patient Record in Well-Life Hospital .**
 
 ![image](WELL LIFE.png)
 
 My final Capstone using Power BI with SkillAhead Academy
+
+## SALES AND REVENUE ANALYSIS
+
+**KML Sales Analysis between year 2015 to 2018.**
+
+This project is my final Capstone project using MS- Excel with SkillAhead Academy. I started my skill is Data analytics with this Project 
+
+![image](Screenshot 2026-10-17 194146.png)
+
+[Read More](https://lnkd.in/p/etg9RFah)
+
 
 ## CONTACT DETAILS
 
