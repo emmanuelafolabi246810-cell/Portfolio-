@@ -52,7 +52,7 @@ I Created a relationship between the Appointment table, Patient table and Billin
 
 ![image](Tender Dashboard 1.jpg)
 
-**Patient Record Analysis in Well-Life Hospital .**
+##Patient Record Analysis in Well-Life Hospital .
 
 This personal project has improve my skill in the aspect of Data Cleaning, Data Modelling, Simple DAX and Building of Dashboards using Power BI.
 
