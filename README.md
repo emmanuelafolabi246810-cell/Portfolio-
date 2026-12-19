@@ -36,7 +36,7 @@ This personal project has improve my analytical skill in the aspect of Merging o
 
 >Merging of Tables<
 
-The Appointment Tables was Merged with the Doctors Table and Treatment Table Using a Common ID
+The Hospital Appointment Table was Merged with the Doctors Table and Treatment Table Using a Common ID
 
 ![image](TABLE MERGING.jpg)
 
