@@ -36,7 +36,9 @@ This personal project has improve my analytical skill in the aspect of Merging o
 
 >>>>Merging of Tables
 
-Three tables was Merged using a common ID
+The Appointment Tables was Merged with the Doctors Table and Treatment Table Using a Common ID
+
+
 
 
 
