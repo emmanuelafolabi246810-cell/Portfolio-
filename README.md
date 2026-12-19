@@ -34,7 +34,7 @@ I offer beginners training programs in data analysis, visualization, and data-dr
 
 [Download Dataset](https://drive.google.com/drive/folders/1sLAyBh03vFTMKleGYgK-M6NKPtEo9it_?usp=drive_link)
 
->Merging of Tables<
+>Merging of Tables
 
 The Hospital Appointment Table was Merged with the Doctors Table and Treatment Table Using a Common ID
 
@@ -42,13 +42,13 @@ The Hospital Appointment Table was Merged with the Doctors Table and Treatment T
 
 ![image](TABLE MERGING 2.jpg)
 
->Data Modelling<
+>Data Modelling
 
 I Created a relationship between the Appointment table, Patient table and Billing table
 
 ![image](Screenshot 2026-12-19 231641.jpg)
 
->Dashboard<
+>Dashboard
 
 ![image](Tender Dashboard 1.jpg)
 
@@ -59,6 +59,33 @@ I Created a relationship between the Appointment table, Patient table and Billin
 My final Capstone using Power BI with SkillAhead Academy
 
 ## SALES AND REVENUE ANALYSIS
+
+## Appointment Attendance Analysis of Tender Hospital.
+
+**This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards using only Power BI.** 
+
+>The Datasets I used for this Personal Project 👇
+
+[Download Dataset](https://drive.google.com/drive/folders/1sLAyBh03vFTMKleGYgK-M6NKPtEo9it_?usp=drive_link)
+
+>Merging of Tables
+
+The Hospital Appointment Table was Merged with the Doctors Table and Treatment Table Using a Common ID
+
+![image](TABLE MERGING.jpg)
+
+![image](TABLE MERGING 2.jpg)
+
+>Data Modelling
+
+I Created a relationship between the Appointment table, Patient table and Billing table
+
+![image](Screenshot 2026-12-19 231641.jpg)
+
+>Dashboard
+
+![image](Tender Dashboard 1.jpg)
+
 
 **KML Sales Analysis between year 2015 to 2018.**
 
