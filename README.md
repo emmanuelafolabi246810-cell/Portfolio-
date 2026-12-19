@@ -30,11 +30,11 @@ I offer beginners training programs in data analysis, visualization, and data-dr
 
 This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards
 
->>>>The Datasets I used for this Personal Project 👇
+>The Datasets I used for this Personal Project 👇
 
 [Download Dataset](https://drive.google.com/drive/folders/1sLAyBh03vFTMKleGYgK-M6NKPtEo9it_?usp=drive_link)
 
->>>>Merging of Tables
+>Merging of Tables
 
 The Appointment Tables was Merged with the Doctors Table and Treatment Table Using a Common ID
 
@@ -42,11 +42,19 @@ The Appointment Tables was Merged with the Doctors Table and Treatment Table Usi
 
 ![image](TABLE MERGING 2.jpg)
 
->>>>Data Modelling
+>Data Modelling
 
 I Created a relationship between the Appointment table, Patient table and Billing table
 
+![image](Screenshot 2026-12-19 231641.jpg)
+
+>Dashboard
+
 ![image]()
+
+
+
+
 
 **A Breakdown of Patient Record in Well-Life Hospital .**
 
