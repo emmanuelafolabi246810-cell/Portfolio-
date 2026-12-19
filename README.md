@@ -26,9 +26,9 @@ I offer beginners training programs in data analysis, visualization, and data-dr
 
 ## ATTENDANCE AND APPOINTMENT ANALYSIS
 
-**Appointment Attendance Analysis of Tender Hospital.**
+## Appointment Attendance Analysis of Tender Hospital.
 
-This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards using only Power BI. 
+**This personal project has improve my analytical skill in the aspect of Merging of Tables, Data Modelling, Advance DAX and Building of Dashboards using only Power BI.** 
 
 >The Datasets I used for this Personal Project 👇
 
