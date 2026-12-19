@@ -82,19 +82,17 @@ I Created a relationship between the Appointment table, Patient table and Billin
 
 ![image](Screenshot 2026-12-19 231641.jpg)
 
->Dashboard
+>Revenue Dashboard
 
-![image](Tender Dashboard 1.jpg)
-
+![image](revenue Analysis of Tender Hostital.jpg)
 
 **KML Sales Analysis between year 2015 to 2018.**
 
-This project is my final Capstone project using MS- Excel with SkillAhead Academy. I started my skill is Data analytics with this Project 
+**This project is my final Capstone project using MS- Excel with SkillAhead Academy. I started my skill is Data analytics with this Project.**
 
 ![image](Screenshot 2026-10-17 194146.png)
 
 [Read More](https://lnkd.in/p/etg9RFah)
-
 
 ## CONTACT DETAILS
 
